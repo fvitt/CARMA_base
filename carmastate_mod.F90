@@ -994,6 +994,7 @@ contains
 
     ! Calculate the impact of microphysics upon the state.
     call step(cstate%f_carma, cstate, rc)
+    if (rc < RC_OK) return
 
     call fixcorecol(cstate%f_carma, cstate, rc)
 
